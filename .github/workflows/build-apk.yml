@@ -10,6 +10,14 @@ jobs:
           if [ ! -f settings.gradle ]; then
             unzip -o -q "$(ls *.zip | head -n 1)" -x '.github/*'
           fi
+      - name: Inspect Android project sources
+        run: |
+          echo "===== APP GRADLE ====="
+          cat app/build.gradle
+          echo "===== ANDROID MANIFEST ====="
+          cat app/src/main/AndroidManifest.xml
+          echo "===== JAVA SOURCES ====="
+          find app/src/main/java -type f -name '*.java' -print -exec sed -n '1,360p' {} \;
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
