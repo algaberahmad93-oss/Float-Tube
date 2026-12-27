@@ -94,15 +94,18 @@ public class FloatingService extends Service {
                 ? WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY
                 : WindowManager.LayoutParams.TYPE_PHONE;
 
-        int w = Math.min((int) (s.widthPixels * 0.56f), dp(720));
-        int h = Math.max(dp(160), w * 9 / 16);
+        // Medium floating window close to the size shown in the user's car-screen photo.
+        int w = clamp((int) (s.widthPixels * 0.40f), dp(240), dp(440));
+        int h = Math.max(dp(150), w * 9 / 16 + dp(36));
         lp = new WindowManager.LayoutParams(w, h, type,
-                WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE
-                        | WindowManager.LayoutParams.FLAG_NOT_TOUCH_MODAL
+                WindowManager.LayoutParams.FLAG_NOT_TOUCH_MODAL
                         | WindowManager.LayoutParams.FLAG_WATCH_OUTSIDE_TOUCH
                         | WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN
                         | WindowManager.LayoutParams.FLAG_HARDWARE_ACCELERATED,
                 PixelFormat.TRANSLUCENT);
+        // Keep the overlay focusable so WebView search/login fields can open the keyboard.
+        lp.softInputMode = WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE
+                | WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_HIDDEN;
         lp.gravity = Gravity.TOP | Gravity.LEFT;
         lp.x = dp(12);
         lp.y = dp(40);
@@ -254,6 +257,8 @@ public class FloatingService extends Service {
     @SuppressLint("SetJavaScriptEnabled")
     private void createWebView(String url) {
         web = new WebView(this);
+        web.setFocusable(true);
+        web.setFocusableInTouchMode(true);
         WebSettings settings = web.getSettings();
         settings.setJavaScriptEnabled(true);
         settings.setDomStorageEnabled(true);
@@ -304,6 +309,7 @@ public class FloatingService extends Service {
         });
 
         content.addView(web, 0, new FrameLayout.LayoutParams(-1, -1));
+        web.requestFocus(View.FOCUS_DOWN);
         web.loadUrl(url);
     }
 
