@@ -298,12 +298,16 @@ public class FloatingService extends Service {
                 videoHolder.removeAllViews();
                 videoHolder.addView(view, new FrameLayout.LayoutParams(-1, -1));
                 videoHolder.setVisibility(View.VISIBLE);
+                // The WebView page must not remain above the actual fullscreen video surface.
+                // Keeping it INVISIBLE (rather than removing it) preserves playback/session state.
+                web.setVisibility(View.INVISIBLE);
+                videoHolder.bringToFront();
                 videoMode = true;
                 bar.setVisibility(View.GONE);
                 resizeGrip.setVisibility(View.GONE);
-                dragStrip.setVisibility(View.VISIBLE);
-                root.setBackgroundColor(Color.BLACK);
-                content.setBackgroundColor(Color.BLACK);
+                dragStrip.setVisibility(View.GONE);
+                root.setBackgroundColor(Color.TRANSPARENT);
+                content.setBackgroundColor(Color.TRANSPARENT);
             }
             @Override public void onHideCustomView() { hideVideo(); }
         });
@@ -317,6 +321,7 @@ public class FloatingService extends Service {
         if (videoCallback == null) return;
         videoHolder.removeAllViews();
         videoHolder.setVisibility(View.GONE);
+        if (web != null) web.setVisibility(View.VISIBLE);
         WebChromeClient.CustomViewCallback callback = videoCallback;
         videoCallback = null;
         videoMode = false;
@@ -324,6 +329,7 @@ public class FloatingService extends Service {
         resizeGrip.setVisibility(View.VISIBLE);
         dragStrip.setVisibility(View.GONE);
         root.setBackgroundColor(Color.BLACK);
+        content.setBackgroundColor(Color.BLACK);
         callback.onCustomViewHidden();
     }
 
