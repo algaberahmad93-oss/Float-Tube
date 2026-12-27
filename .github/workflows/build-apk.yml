@@ -10,6 +10,10 @@ jobs:
           if [ ! -f settings.gradle ]; then
             unzip -o -q "$(ls *.zip | head -n 1)" -x '.github/*'
           fi
+      - name: Apply floating video player improvements
+        run: |
+          mkdir -p app/src/main/java/com/floattube/app
+          cp overrides/FloatingService.java app/src/main/java/com/floattube/app/FloatingService.java
       - name: Inspect Android project sources
         run: |
           echo "===== APP GRADLE ====="
