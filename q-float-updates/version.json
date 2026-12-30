@@ -1,5 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/q-float-updates/q-float-v1.8.apk.b64"
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/q-float-updates/q-float-v1.9.apk.b64",
+  "apkParts": [
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/q-float-updates/q-float-v1.9.apk.b64"
+  ],
+  "sha256": "2b1301862847a479fa4615a1ec60de54e7948b4790fafd17db1ee4b2f65ae88a"
 }
