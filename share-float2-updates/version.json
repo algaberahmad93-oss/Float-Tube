@@ -1,9 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.4.apk.b64",
-  "apkParts": [
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.4.apk.b64"
-  ],
-  "sha256": "72b1afc1d81702c0dd6452bcdc7dbd8b97163bc05a90746d4e957731a871246c"
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.5.apk.b64",
+  "sha256": "34c5f956e95166d9da030d104f3e536e18c33ecf5ce4ef09502f22f37eb373a7"
 }
