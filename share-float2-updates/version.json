@@ -1,6 +1,19 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.6.apk.b64",
-  "notes": "بحث يوتيوب حقيقي فوق النافذة: اقتراحات أثناء الكتابة ونتائج بصور، ✕ يساراً وأيقونة بحث يوتيوب بجانبه"
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part1.apk.b64",
+  "apkParts": [
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part1.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part2.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part3.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part4.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part5.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part6.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part7.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part8.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part9.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part10.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part11.apk.b64"
+  ],
+  "notes": "يوتيوب مدمج في عائم B: بحث وتشغيل من الشاشة نفسها دون فتح مرسِل B، بث مباشر والهاتف احتياط"
 }
