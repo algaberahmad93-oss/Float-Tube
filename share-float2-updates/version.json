@@ -1,19 +1,19 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part1.apk.b64",
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.8-part1.apk.b64",
   "apkParts": [
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part1.apk.b64",
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part2.apk.b64",
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part3.apk.b64",
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part4.apk.b64",
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part5.apk.b64",
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part6.apk.b64",
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part7.apk.b64",
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part8.apk.b64",
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part9.apk.b64",
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part10.apk.b64",
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.7-part11.apk.b64"
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.8-part1.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.8-part2.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.8-part3.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.8-part4.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.8-part5.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.8-part6.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.8-part7.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.8-part8.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.8-part9.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.8-part10.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-float2-updates/share-float2-v1.8-part11.apk.b64"
   ],
-  "notes": "يوتيوب مدمج في عائم B: بحث وتشغيل من الشاشة نفسها دون فتح مرسِل B، بث مباشر والهاتف احتياط"
+  "notes": "يوتيوب مدمج داخل النافذة العائمة نفسها: بحث واقتراحات ونتائج وتشغيل داخل النافذة وعلى الشاشة نفسها بلا مرسِل"
 }
