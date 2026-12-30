@@ -1,21 +1,21 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.7-part1.apk.b64",
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.8-part1.apk.b64",
   "apkParts": [
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.7-part1.apk.b64",
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.7-part2.apk.b64",
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.7-part3.apk.b64",
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.7-part4.apk.b64",
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.7-part5.apk.b64",
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.7-part6.apk.b64",
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.7-part7.apk.b64",
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.7-part8.apk.b64",
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.7-part9.apk.b64",
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.7-part10.apk.b64",
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.7-part11.apk.b64",
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.7-part12.apk.b64",
-    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.7-part13.apk.b64"
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.8-part1.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.8-part2.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.8-part3.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.8-part4.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.8-part5.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.8-part6.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.8-part7.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.8-part8.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.8-part9.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.8-part10.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.8-part11.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.8-part12.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.8-part13.apk.b64"
   ],
-  "notes": "بث مباشر دون تنزيل وبلا انتظار اكتمال ملف، والتنزيل احتياط عند الفشل"
+  "notes": "إلغاء البث المباشر: تنزيل تدريجي سريع 360 بأجزاء متوازية يبدأ على الشاشة أثناء التنزيل ثم كاش فوري وترقية جودة بالخلفية، وزر تنزيل مسبق بجانب كل رابط محفوظ مع حالة ونسبة وإلغاء/استئناف، وقوائم تنزّل بالترتيب"
 }
