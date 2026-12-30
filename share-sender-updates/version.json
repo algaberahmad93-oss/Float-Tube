@@ -1,0 +1,20 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.2-part1.apk.b64",
+  "apkParts": [
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.2-part1.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.2-part2.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.2-part3.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.2-part4.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.2-part5.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.2-part6.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.2-part7.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.2-part8.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.2-part9.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.2-part10.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.2-part11.apk.b64",
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/share-sender-updates/share-sender-v1.2-part12.apk.b64"
+  ],
+  "sha256": "890c6a67ef1db5c72f1c4ceac8d638e36a3fb686954c1fbd9aae8260d3748ae7"
+}
