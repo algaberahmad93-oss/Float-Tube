@@ -1,0 +1,14 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2",
+  "sizeBytes": 33335,
+  "apkUrl": "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/screen-boost-updates/part-aa.b64",
+  "apkParts": [
+    "https://raw.githubusercontent.com/algaberahmad93-oss/Float-Tube/main/screen-boost-updates/part-aa.b64"
+  ],
+  "changelog": [
+    "إرسال التقرير إلى Muse تلقائياً دون مشاركة",
+    "حفظ التقرير وإعادة إرساله عند عودة الإنترنت",
+    "تحديث وتنزيل تلقائي 0-100"
+  ]
+}
